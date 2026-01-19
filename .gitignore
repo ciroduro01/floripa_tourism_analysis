@@ -1,0 +1,12 @@
+# Credentials and local paths
+config.py
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+#Other
+.csv
+.png
